@@ -1,27 +1,25 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
     <head>
-        <title>Scriptings</title>
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Text-to-Speech-to-Text-to-Speech</title>
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
         <link rel="stylesheet" type="text/css" href="css/main.css">
     </head>
 
 	<body>
         <div id="wrapper">
             <div id="header">
-                <h1 class="headline">-TEXT-TO-SPEECH-TO-TEXT-TO-SPEECH-</h1>
-
+                <h1 class="headline" style="display:none;">-TEXT-TO-SPEECH-TO-TEXT-TO-SPEECH-</h1>
             </div>
-           
+
             <div id="main">
                 <div id="textField">
-                    <p>Enter your text here</p>
+                    <p>Enter your text here (German)</p>
                     <hr class="line">
 
-                    <input type="text" id="field" x-webkit-speech >
-
-                   
-
+                    <input type="text" id="field" placeholder="Geben Sie hier Ihren Text ein...">
 
                     <hr class="line">
                     <button id="speakButton">Start</button>
@@ -31,15 +29,18 @@
                     <p id="result"></p>
                     <hr class="line">
 
-
+                    <div id="browserWarning" style="display:none; color: #ff0000; margin-top: 20px;">
+                        <p><strong>Browser Compatibility:</strong></p>
+                        <p>This application works best in Chrome, Edge, or Safari.</p>
+                        <p>Firefox does not support Speech Recognition.</p>
+                    </div>
                 </div>
             </div>
        </div>
 
-
 	</body>
 
 	<footer>
-		<script src = "js/main.js"></script>
+		<script src="js/main.js"></script>
 	</footer>
 </html>
